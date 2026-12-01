@@ -1,11 +1,11 @@
 :root {
-  --bg: #0a1410;
-  --surface: #101c17;
-  --surface-2: #14221c;
-  --border: #1a2e24;
-  --border-2: #2a3f34;
-  --text: #f4f7f5;
-  --text-dim: #869f91;
+  --bg: #18181b;
+  --surface: #27272a;
+  --surface-2: #3f3f46;
+  --border: #3f3f46;
+  --border-2: #52525b;
+  --text: #fafafa;
+  --text-dim: #a1a1aa;
   --teal: #2a9d8f;
   --yellow: #e9c46a;
   --earth: #d4a373;
@@ -23,7 +23,7 @@ a:hover { text-decoration: underline; }
 .container { max-width: 720px; margin: 0 auto; padding: 0 24px; }
 nav {
   position: sticky; top: 0;
-  background: rgba(10, 20, 16, 0.85);
+  background: rgba(24, 24, 27, 0.85);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border);
   padding: 14px 0;
